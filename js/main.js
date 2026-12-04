@@ -166,3 +166,46 @@
   window.addEventListener('resize', takip);
   takip();
 })();
+ /*İLETİİSİM */
+ (function () {
+  var form = document.getElementById('geriBildirimForm');
+  var durum = document.getElementById('formDurum');
+  var btn = form.querySelector('button[type="submit"]');
+
+  // Gönderim mantığı: bu bilgiler müşteri ilişkileri temsilcisine e-postayla iletilecektir.
+  var TEMSILCI_EPOSTA = 'musteri@asiyan.com';
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    // Boş alan kontrolü
+    if (!form.checkValidity()) {
+      durum.className = 'alert alert-warning mt-3';
+      durum.textContent = 'Lütfen tüm alanları doğru şekilde doldurun.';
+      form.reportValidity();
+      return;
+    }
+
+    var veri = {
+      alici: TEMSILCI_EPOSTA,
+      gonderen: form.eposta.value.trim(),
+      baslik: form.baslik.value.trim(),
+      icerik: form.icerik.value.trim()
+    };
+
+    // Gönderim simülasyonu (sunucu kodu yok)
+    btn.disabled = true;
+    btn.textContent = 'Gönderiliyor...';
+    durum.className = '';
+    durum.textContent = '';
+
+    setTimeout(function () {
+      console.log('Müşteri ilişkilerine iletilecek veri:', veri);
+      durum.className = 'alert alert-success mt-3';
+      durum.textContent = 'Mesajınız müşteri ilişkileri temsilcisine iletildi. Teşekkür ederiz!';
+      form.reset();
+      btn.disabled = false;
+      btn.textContent = 'Gönder';
+    }, 800);
+  });
+})();
