@@ -744,3 +744,17 @@
 html { scroll-behavior:smooth; }
 .asiyan-donem-bolum { scroll-margin-top:110px; margin-bottom:3rem; }
 .asiyan-donem-bolum:last-child { margin-bottom:0; }
+
+/* Mobil menü (hamburger) ikonu görünür olsun */
+.navbar-toggler {
+  border: 1px solid rgba(0, 0, 0, .35);
+}
+.navbar-toggler-icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
