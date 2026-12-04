@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Yatak Odası Ürünlerimiz - Aşiyan</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Aşiyan yatak odası ürünleri: 1960'lardan günümüze dönemsel karyola, komodin, şifonyer ve yatak tekstili seçenekleri." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Space+Grotesk&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="visually-hidden">Yükleniyor...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+<div class="navbar navbar-expand-lg sticky-top" style="background-color: #EFE8DD;">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">
+            <img src="img/logo.png" alt="Aşiyan Logo" class="me-2" style="width: 120px; height: 70px;">
+        </a>
+        <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse" aria-controls="navbarCollapse"
+            aria-expanded="false" aria-label="Menüyü aç/kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+                <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" aria-expanded="false">Ürünlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="Salon.html" class="dropdown-item">Salon</a>
+                        <a href="mutfakUrunler.html" class="dropdown-item">Mutfak</a>
+                        <a href="yatakOdasiUrunler.html" class="dropdown-item active" aria-current="page">Yatak Odası</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Birimlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="tasarimbirimi.html" class="dropdown-item">Tasarım</a>
+                        <a href="uretimbirimi.html" class="dropdown-item">Üretim</a>
+                    </div>
+                </div>
+
+                <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+                <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+            </div>
+
+            <div class="navbar-auth d-flex gap-2">
+                <a href="GirisYap.html" class="btn btn-outline-primary">Giriş Yap</a>
+                <a href="Kaydol.html" class="btn btn-primary">Üye Ol</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid pb-5 bg-primary hero-header">
+        <div class="container py-5">
+            <div class="row g-3 align-items-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-1 mb-0 animated slideInLeft">Yatak Odası Ürünlerimiz</h1>
+                </div>
+                <div class="col-lg-6 animated slideInRight">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-end mb-0">
+                            <li class="breadcrumb-item"><a class="text-primary" href="index.html">Ana Sayfa</a></li>
+                            <li class="breadcrumb-item text-secondary">Ürünlerimiz</li>
+                            <li class="breadcrumb-item text-secondary active" aria-current="page">Yatak Odası</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+<section class="asiyan-urun-sayfa">
+  <div class="container">
+    <div class="row g-4">
+
+      <aside class="col-sm-4 col-lg-3">
+        <nav class="asiyan-donem-menu" id="donemMenu" aria-label="Dönemler">
+          <h2>Yatak Odası Ürünlerimiz</h2>
+          <a href="#donem-1960" class="aktif">1960'lar esintili Yatak Odası Ürünlerimiz</a>
+          <a href="#donem-1970">1970'ler esintili Yatak Odası Ürünlerimiz</a>
+          <a href="#donem-1980">1980'ler esintili Yatak Odası Ürünlerimiz</a>
+          <a href="#donem-1990">1990'lar esintili Yatak Odası Ürünlerimiz</a>
+          <a href="#donem-2000">2000'ler esintili Yatak Odası Ürünlerimiz</a>
+          <a href="#donem-gunumuz">Günümüz esintili Yatak Odası Ürünlerimiz</a>
+        </nav>
+      </aside>
+
+      <main class="col-sm-8 col-lg-9">
+
+        <!-- ================= 1960'lar ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1960" aria-labelledby="baslik-1960">
+          <h2 id="baslik-1960" class="h3 mb-3">1960'lar esintili Yatak Odası Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/60larYatak (1).png" alt="Retro Geometrik Desenli Nevresim Takımı" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1960'lar</small>
+                <h3>Retro Geometrik Desenli Nevresim Takımı</h3>
+                <p>Hardal, turuncu ve zeytin tonlarındaki yuvarlak motiflerle 60'ların neşeli yatak odası havası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Pamuklu kumaş</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/60larYatak (2).png" alt="Tik Platform Karyola" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1960'lar</small>
+                <h3>Tik Platform Karyola</h3>
+                <p>Başlığa entegre askılı komodinleriyle alçak profilli, sıcak tonlu tik karyola.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Tik kaplama</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/60larYatak (3).png" alt="Konik Ayaklı Tik Komodin" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1960'lar</small>
+                <h3>Konik Ayaklı Tik Komodin</h3>
+                <p>Tek çekmeceli, açık raflı ve pirinç tutamaklı, ince konik ayaklı komodin.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Tik kaplama, pirinç tutamak</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 1970'ler ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1970" aria-labelledby="baslik-1970">
+          <h2 id="baslik-1970" class="h3 mb-3">1970'ler esintili Yatak Odası Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/70lerYatakOdasi.png" alt="Çıtalı Başlıklı Çam Karyola" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1970'ler</small>
+                <h3>Çıtalı Başlıklı Çam Karyola</h3>
+                <p>Çıtalı başlığı ve yan çekmeceleriyle ahşap dokusunu öne çıkaran açık renk karyola.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif çam</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/70lerYatakOdasi3.png" alt="Terracotta Desenli Yatak Örtüsü" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1970'ler</small>
+                <h3>Terracotta Desenli Yatak Örtüsü</h3>
+                <p>Kabartmalı baklava motifleri ve toprak tonlarıyla 70'lerin sıcaklığını getiren örtü.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Pamuklu, kabartmalı dokuma</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 1980'ler ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1980" aria-labelledby="baslik-1980">
+          <h2 id="baslik-1980" class="h3 mb-3">1980'ler esintili Yatak Odası Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/80lerYatak (1).png" alt="Altı Çekmeceli Beyaz Şifonyer" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1980'ler</small>
+                <h3>Altı Çekmeceli Beyaz Şifonyer</h3>
+                <p>Düz, parlak beyaz yüzeyli, geniş depolama sunan çok çekmeceli şifonyer.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> MDF, lake</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/80lerYatak (2).png" alt="Antrasit Döşemeli Karyola" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1980'ler</small>
+                <h3>Antrasit Döşemeli Karyola</h3>
+                <p>Yuvarlak köşeli yüksek başlığı ve ince metal ayaklarıyla antrasit gri karyola.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Kumaş döşeme, metal ayak</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/80lerYatak (3).png" alt="Açık Nişli Beyaz Komodin" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1980'ler</small>
+                <h3>Açık Nişli Beyaz Komodin</h3>
+                <p>Açık nişi ve tek çekmecesiyle sade hatlı beyaz komodin.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> MDF, lake</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 1990'lar ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1990" aria-labelledby="baslik-1990">
+          <h2 id="baslik-1990" class="h3 mb-3">1990'lar esintili Yatak Odası Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/90larYatak (1).png" alt="Pastel Çizgili Nevresim Takımı" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1990'lar</small>
+                <h3>Pastel Çizgili Nevresim Takımı</h3>
+                <p>Bej, sarı ve soluk mavi çizgileriyle sakin, doğal tonlu nevresim takımı.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Pamuklu kumaş</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/90larYatak (2).png" alt="Açık Çam Karyola" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1990'lar</small>
+                <h3>Açık Çam Karyola</h3>
+                <p>Düz çıtalı baş ve ayak uçlu, doğal çam tonlu sade karyola.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif çam</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/90larYatak (3).png" alt="Çam Çekmeceli Komodin" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1990'lar</small>
+                <h3>Çam Çekmeceli Komodin</h3>
+                <p>Tek çekmeceli, alt raflı ve topuz tutamaklı doğal çam komodin.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif çam</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 2000'ler ================= -->
+        <section class="asiyan-donem-bolum" id="donem-2000" aria-labelledby="baslik-2000">
+          <h2 id="baslik-2000" class="h3 mb-3">2000'ler esintili Yatak Odası Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2000lerYatak (1).png" alt="İki Çekmeceli Beyaz Komodin" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">2000'ler</small>
+                <h3>İki Çekmeceli Beyaz Komodin</h3>
+                <p>Tutamaksız, düz hatlı ve iki çekmeceli minimal beyaz komodin.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> MDF, lake</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2000lerYatak (2).png" alt="Siyah Demir Karyola" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">2000'ler</small>
+                <h3>Siyah Demir Karyola</h3>
+                <p>Pirinç rengi topuzlu, ince çubuk detaylı siyah metal karyola.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Metal, pirinç kaplama topuz</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2000lerYatak (3).png" alt="Pastel Ekose Nevresim Takımı" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">2000'ler</small>
+                <h3>Pastel Ekose Nevresim Takımı</h3>
+                <p>Soluk pembe ve nane yeşili ince çizgilerle desenlenmiş, hafif renkli nevresim takımı.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Pamuklu kumaş</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= Günümüz ================= -->
+        <section class="asiyan-donem-bolum" id="donem-gunumuz" aria-labelledby="baslik-gunumuz">
+          <h2 id="baslik-gunumuz" class="h3 mb-3">Günümüz esintili Yatak Odası Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2010larYatak (1).png" alt="Geometrik Desenli Nevresim Takımı" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">Günümüz</small>
+                <h3>Geometrik Desenli Nevresim Takımı</h3>
+                <p>Antrasit, gri ve krem yarım daire desenleriyle modern geometrik nevresim.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Pamuklu kumaş</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2010larYatak (2).png" alt="Koyu Kahve Platform Karyola" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">Günümüz</small>
+                <h3>Koyu Kahve Platform Karyola</h3>
+                <p>Yüksek düz başlıklı, alçak ve sade hatlı koyu kahve karyola.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Ahşap esaslı panel, koyu kaplama</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2010larYatak (3).png" alt="Koyu Kahve İki Çekmeceli Komodin" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">Günümüz</small>
+                <h3>Koyu Kahve İki Çekmeceli Komodin</h3>
+                <p>Karyolayla aynı koyu tonda, düz yüzeyli ve iki çekmeceli komodin.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Ahşap esaslı panel, koyu kaplama</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer Start -->
+<div class="container-fluid bg-dark text-white-50 footer pt-5" id="footer-harita">
+  <div class="container py-5">
+    <div class="row g-5">
+      <div class="col-md-6 col-lg-3">
+        <a href="index.html" class="d-inline-block mb-3 text-decoration-none">
+          <img src="img/logo.png" alt="Aşiyan Logo" class="img-fluid" style="max-width: 150px;">
+        </a>
+        <p class="mb-0">
+          1960’lardan günümüze ev dizaynının malzemelerini, renklerini ve yaşam alanı kurgularını bir araya getiren dönemsel tasarım seçkisi.
+        </p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bize Ulaşın</h3>
+        <p><i class="fa fa-map-marker-alt me-3" aria-hidden="true"></i>Kocaeli / İzmit</p>
+        <p><i class="fa fa-phone-alt me-3" aria-hidden="true"></i>0222 111 33 44</p>
+        <p class="mb-0"><i class="fa fa-envelope me-3" aria-hidden="true"></i>melomedya@asiyan.com</p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Hızlı Bağlantılar</h3>
+        <a class="btn btn-link" href="index.html">Ana Sayfa</a>
+        <a class="btn btn-link" href="index.html#duyurular">Duyurular</a>
+        <a class="btn btn-link" href="index.html#donem-katalogu">Dönemler</a>
+        <a class="btn btn-link" href="index.html#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bizi Takip Edin</h3>
+        <p class="small mb-3">Yeni dönem koleksiyonları ve duyurular için kanallarımız:</p>
+        <div class="d-flex pt-1">
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2" href="index.html" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="copyright">
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          © <a class="border-bottom" href="index.html">Aşiyan</a>, Tüm Hakları Saklıdır.
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="footer-menu">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="index.html#duyurular">Duyurular</a>
+            <a href="index.html#donem-katalogu">Katalog</a>
+            <a href="index.html#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#!" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Yukarı çık"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

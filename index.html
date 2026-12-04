@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Aşiyan- Dönemsel Ev Tasarımı</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Space+Grotesk&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body style="background-color: #EFE8DD;">
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+<div class="navbar navbar-expand-lg sticky-top" style="background-color: #EFE8DD;">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">
+            <img src="img/logo.png" alt="Aşiyan Logo" class="me-2" style="width: 120; height: 70px;">
+        </a>
+        <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse" aria-controls="navbarCollapse"
+            aria-expanded="false" aria-label="Menüyü aç/kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto">
+                <a href="index.html" class="nav-item nav-link active" aria-current="page">Ana Sayfa</a>
+                <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Ürünlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="Salon.html" class="dropdown-item">Salon</a>
+                        <a href="mutfakUrunler.html" class="dropdown-item">Mutfak</a>
+                        <a href="yatakOdasiUrunler.html" class="dropdown-item">Yatak Odası</a>
+                    </div>
+                </div>
+                
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Birimlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="tasarimbirimi.html" class="dropdown-item">Tasarım</a>
+                        <a href="uretimbirimi.html" class="dropdown-item">Üretim</a>
+                    </div>
+                </div>
+
+                <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+                <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+            </div>
+
+            <div class="navbar-auth d-flex gap-2">
+                <a href="GirisYap.html" class="btn btn-outline-primary">Giriş Yap</a>
+                <a href="Kaydol.html" class="btn btn-primary">Üye Ol</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid pb-5 hero-header bg-light mb-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h1 class="display-1 mb-4 animated slideInRight">Evinize Bizimle <span class="text-primary">Ruh</span>
+                        Katın</h1>
+                    <h5 class="d-inline-block border border-2 border-white py-3 px-5 mb-0 animated slideInRight">
+                        Dönemsel Mobilyada En iyisi</h5>
+                </div>
+                <div class="col-lg-6">
+                    <div class="owl-carousel header-carousel animated fadeIn">
+                        <a class="asiyan-slide" href="Salon.html" aria-label="1960'lar Salon Takımı, ürün detayı">
+                            <img class="img-fluid" src="img/1960laroturmasalonu.png" alt="1960'lar konik ayaklı ceviz oturma grubu">
+                            <div class="asiyan-slide-yazi">
+                            <h3>1960'lar Salon Takımı</h3>
+                            <p>Keşfetmek için Tıklayın</p>
+                            </div>
+                        </a>
+
+                        <a class="asiyan-slide" href="yatakOdasiUrunler.html" aria-label="1970'ler Yatak Odası, ürün detayı">
+                            <img class="img-fluid" src="img/1970leryatakodasi.jpg" alt="1970'ler koyu ahşap başlıklı yatak odası">
+                            <div class="asiyan-slide-yazi">
+                            <h3>1970'ler Yatak Odası</h3>
+                            <p>Keşfetmek için Tıklayın</p>
+                            </div>
+                        </a>
+
+                        <a class="asiyan-slide" href="yatakOdasiUrunler.html" aria-label="1980'ler Yatak Odası, ürün detayı">
+                            <img class="img-fluid" src="img/19080leryatakOdasi.jpg" alt="1980'ler kobalt ve krem yatak odası">
+                            <div class="asiyan-slide-yazi">
+                            <h3>1980'ler Yatak Odası</h3>
+                            <p>Keşfetmek için Tıklayın</p>
+                            </div>
+                        </a>
+
+                        <a class="asiyan-slide" href="mutfakUrunler.html" aria-label="1990'lar Mutfak, ürün detayı">
+                            <img class="img-fluid" src="img/1990larmutfak.webp" alt="1990'lar krem ahşap kapaklı mutfak">
+                            <div class="asiyan-slide-yazi">
+                            <h3>1990'lar Mutfak</h3>
+                            <p>Keşfetmek için Tıklayın</p>
+                            </div>
+                        </a>
+
+                        <a class="asiyan-slide" href="Salon.html" aria-label="2000'ler Oturma Odası, ürün detayı">
+                            <img class="img-fluid" src="img/2000lerSalon.jpg" alt="2000'ler modüler köşe koltuklu oturma odası">
+                            <div class="asiyan-slide-yazi">
+                            <h3>2000'ler Oturma Odası</h3>
+                            <p>Keşfetmek için Tıklayın</p>
+                            </div>
+                        </a>
+
+                        <a class="asiyan-slide" href="mutfakUrunler.html" aria-label="Günümüz Mutfağı, ürün detayı">
+                            <img class="img-fluid" src="img/mutfakgunumuz.jpg" alt="Günümüz açık meşe ve beyaz mutfak">
+                            <div class="asiyan-slide-yazi">
+                            <h3>Günümüz Mutfağı</h3>
+                            <p>Keşfetmek için Tıklayın</p>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+    <!-- Duyurular Start (Kriterlere Uygun) -->
+<section class="py-5" id="duyurular" aria-labelledby="duyurularBaslik">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-4">
+      <div>
+        <h2 id="duyurularBaslik" class="mb-1">Duyurular ve Haberler</h2>
+        <p class="mb-0">Koleksiyon,Fiyat ve Güncel Ev Dizaynı için Kaydırınız</p>
+      </div>
+      <a href="duyurular.html" class="asiyan-daha-fazla-btn">Daha Fazla</a>
+    </div>
+
+    <div class="asiyan-kayan-duyurular" id="asiyanDuyuruSatiri" tabindex="0" aria-label="Yatay kayan duyuru kartları">
+      <article class="asiyan-duyuru-kart">
+        <div>
+          <small class="asiyan-tarih"><i class="far fa-calendar-alt me-1" aria-hidden="true"></i>27 Kasım 2026</small>
+          <h3>Ev Dizaynı Güncellemesi</h3>
+          <p>Günümüz ev tasarımlarında eski zamana geri dönüş görülmektedir.</p>
+        </div>
+        <button type="button" class="asiyan-detay-btn" data-bs-toggle="modal" data-bs-target="#asiyanDuyuruModal" data-id="1">Detayları gör</button>
+      </article>
+
+      <article class="asiyan-duyuru-kart">
+        <div>
+          <small class="asiyan-tarih"><i class="far fa-calendar-alt me-1" aria-hidden="true"></i>18 Kasım 2026</small>
+          <h3>1970'ler koleksiyonu yayında</h3>
+          <p>Koyu ceviz, kadife ve sıcak tonlarla 70'lerin salonları bugüne taşındı.</p>
+        </div>
+        <button type="button" class="asiyan-detay-btn" data-bs-toggle="modal" data-bs-target="#asiyanDuyuruModal" data-id="2">Detayları gör</button>
+      </article>
+
+      <article class="asiyan-duyuru-kart">
+        <div>
+          <small class="asiyan-tarih"><i class="far fa-calendar-alt me-1" aria-hidden="true"></i>5 Kasım 2026</small>
+          <h3>Bunu biliyor muydunuz?</h3>
+          <p>19. yüzyıl evlerinin göz alıcı duvar renkleri, bugün yasak olan zehirli pigmentlerle elde ediliyordu.</p>
+        </div>
+        <button type="button" class="asiyan-detay-btn" data-bs-toggle="modal" data-bs-target="#asiyanDuyuruModal" data-id="3">Detayları gör</button>
+      </article>
+
+      <article class="asiyan-duyuru-kart">
+        <div>
+          <small class="asiyan-tarih"><i class="far fa-calendar-alt me-1" aria-hidden="true"></i>22 Ekim 2026</small>
+          <h3>Biliyor muydunuz? Mutfak tezgahlarının "formica"sı aslında bir yalıtım malzemesiydi</h3>
+          <p>1950'lerin pastel mutfaklarının yıldızı laminat, elektrik yalıtımında kullanılan mikanın yerine geliştirildi.</p>
+        </div>
+        <button type="button" class="asiyan-detay-btn" data-bs-toggle="modal" data-bs-target="#asiyanDuyuruModal" data-id="4">Detayları gör</button>
+      </article>
+
+      <article class="asiyan-duyuru-kart">
+        <div>
+          <small class="asiyan-tarih"><i class="far fa-calendar-alt me-1" aria-hidden="true"></i>10 Ekim 2026</small>
+          <h3>Biliyor muydunuz? Bugünkü yerleşik mutfakların atası 1926'da tasarlandı</h3>
+          <p>Frankfurt Mutfağı, dar alanı verimli kullanan ilk modern mutfak kurgusu olarak kabul ediliyor.</p>
+        </div>
+        <button type="button" class="asiyan-detay-btn" data-bs-toggle="modal" data-bs-target="#asiyanDuyuruModal" data-id="5">Detayları gör</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Duyuru Detay Modalı -->
+<div class="modal fade" id="asiyanDuyuruModal" tabindex="-1" aria-labelledby="asiyanModalBaslik" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <small id="asiyanModalTarih" class="text-muted d-block"></small>
+          <h3 class="modal-title h5 mb-0" id="asiyanModalBaslik"></h3>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+      </div>
+      <div class="modal-body">
+        <p id="asiyanModalIcerik" class="mb-3"></p>
+        <div id="asiyanModalEkler"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/duyuru.js"></script>
+<!-- Duyurular End -->
+    <!-- Dönemsel Bloklar Start (Açık Görünüm) -->
+<section class="py-5" id="donem-katalogu" aria-labelledby="katalogBaslik">
+  <div class="container">
+    <h2 id="katalogBaslik" class="mb-2">Dönemsel Ev Dizaynı</h2>
+    <p class="mb-4">1960’lardan günümüze dönemlerin malzeme, renk ve salon-mutfak-yatak odası kurgularını inceleyin.</p>
+
+    <div class="asiyan-donem-listesi">
+      <!-- 1960'lar -->
+      <article class="asiyan-donem-blok">
+        <div class="asiyan-blok-baslik">1960’lar: Fonksiyonel sadelik ve sıcak başlangıçlar</div>
+        <div class="asiyan-blok-icerik">
+          <div class="asiyan-donem-ozet">
+            <p>
+              1960'lar, ev dizaynında sadeliğin ve işlevselliğin öne çıktığı bir dönemdi.
+              Savaş sonrası dönemin modern tasarım anlayışı, özellikle İskandinav ve "mid-century modern" akımlarıyla evlere girdi. 
+              Açık renkli ceviz ve tik gibi ahşaplar, ince konik ayaklı koltuklar ve alçak profilli mobilyalar salonların vazgeçilmeziydi. 
+              Gereksiz süsten kaçınılıyor, ışığı içeri alan açık planlar tercih ediliyordu.
+              
+              Dönemin sonuna doğru pop art ve uzay çağı heyecanı renkleri canlandırdı. 
+              Avokado yeşili ve hardal sarısı gibi tonlar, laminat ve plastik gibi yeni malzemelerle birlikte mutfaklara yayıldı. 
+              Türkiye'de de hızlanan kentleşme ve apartman yaşamıyla birlikte, küçük ama pratik düzenlenmiş modern evler yaygınlaştı.
+            </p>
+            <p><strong>Malzemeler:</strong> Açık ceviz ahşap, konik ayaklar, dokulu pamuklu ve keten kumaşlar, pirinç detaylar.</p>
+            <p><strong>Oda düzeni:</strong> Ferah, alçak profilli oturma grupları ve gün ışığını öne çıkaran sade yerleşim.</p>
+            <p class="mb-2"><strong>Renk paleti:</strong> Avokado yeşili, hardal sarısı, sıcak krem, açık ceviz</p>
+          </div>
+
+          <div class="asiyan-oda-kartlar">
+            <div class="asiyan-oda-kart">
+              <img src="img/1960laroturmasalonu.png" alt="1960'lar Salon Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1960’lar Salon</h3>
+                <p>Konik ayaklı açık ceviz kanepe, avokado ve hardal dokularla aydınlık oturma alanı.</p>
+              </div>
+              <a href="Salon.html" class="asiyan-oda-btn">Salon ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/60larMutfak.webp" alt="1960'lar Mutfak Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1960’lar Mutfak</h3>
+                <p>Parlak laminat dolaplar, retro detaylar ve pratik aile mutfağı kurgusu.</p>
+              </div>
+              <a href="mutfakUrunler.html" class="asiyan-oda-btn">Mutfak ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/60larYatak.webp" alt="1960'lar Yatak Odası Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1960’lar Yatak Odası</h3>
+                <p>Doğal ahşap karyola, sıcak krem duvarlar ve pamuklu dokularla sade dinlenme alanı.</p>
+              </div>
+              <a href="yatakOdasiUrunler.html#donem-1960" class="asiyan-oda-btn">Yatak odası ürünlerini gör</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 1970'ler -->
+      <article class="asiyan-donem-blok">
+        <div class="asiyan-blok-baslik">1970’ler: Sıcak dokular, organik çizgiler</div>
+        <div class="asiyan-blok-icerik">
+          <div class="asiyan-donem-ozet">
+            <p>1970'ler, evlerin daha sıcak, daha rahat ve daha "yaşanmış" hissettirdiği bir dönemdi. 
+              Koyu ceviz ve tik kaplamalar, ahşap duvar panelleri, fitilli kadife kumaşlar ve kalın tüylü halılar salonların imzası oldu. 
+              Yanık turuncu, kahverengi, hardal ve avokado gibi toprak tonları evlere hâkim oldu. 
+              Makrome duvar süsleri, seramik objeler ve bol bitki bu sıcak havayı tamamladı.
+
+              Oturma düzeni de değişti: alçak, derin koltuklar ve çukur oturma alanları sohbet etmeyi ön plana çıkardı. 
+              Televizyonun yaygınlaşmasıyla birlikte salonlar ailenin ortak toplanma noktası haline geldi. 
+              Türkiye'de de televizyon, evin en önemli eşyalarından biri olarak salonun merkezine yerleşti.
+            </p>
+            <p><strong>Malzemeler:</strong> Koyu ceviz ve tik kaplama, fitilli kadife, kalın tüylü halılar, seramik ve makrome.</p>
+            <p><strong>Oda düzeni:</strong> Alçak profilli oturma grupları, şömine ya da TV etrafında kurulan sıcak salonlar.</p>
+            <p class="mb-2"><strong>Renk paleti:</strong> Hardal sarısı, yanık turuncu, avokado yeşili, kahverengi</p>
+          </div>
+
+          <div class="asiyan-oda-kartlar">
+            <div class="asiyan-oda-kart">
+              <img src="img/1970lerSalon.jpg" alt="1970'ler Salon Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1970’ler Salon</h3>
+                <p>Fitilli kadife oturma düzeni, kalın tüylü halı ve makrome detaylarla sıcak atmosfer.</p>
+              </div>
+              <a href="Salon.html" class="asiyan-oda-btn">Salon ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/70lerMutfak.jpg" alt="1970'ler Mutfak Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1970’ler Mutfak</h3>
+                <p>Koyu meşe/ahşap yüzeyler, toprak seramikleri ve samimi köşe düzeni.</p>
+              </div>
+              <a href="mutfakUrunler.html" class="asiyan-oda-btn">Mutfak ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/1970leryatakodasi.jpg" alt="1970'ler Yatak Odası Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1970’ler Yatak Odası</h3>
+                <p>Terracotta ve hardal dokular, koyu ahşap başlık ve yumuşak tekstiller.</p>
+              </div>
+              <a href="yatakOdasiUrunler.html" class="asiyan-oda-btn">Yatak odası ürünlerini gör</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 1980'ler -->
+      <article class="asiyan-donem-blok">
+        <div class="asiyan-blok-baslik">1980’ler: Cesur kontrastlar, geometrik formlar</div>
+        <div class="asiyan-blok-icerik">
+          <div class="asiyan-donem-ozet">
+            <p>
+              1980'ler, 70'lerin toprak tonlarına karşı cesur bir tepkiyle başladı. 
+              Parlak lake yüzeyler, krom ve paslanmaz çelik detaylar, füme cam sehpalar ve deri döşemeler dönemin vazgeçilmezleriydi. 
+              1981'de ortaya çıkan Memphis tasarım grubu, geometrik formlar ve çarpıcı renk kontrastlarıyla postmodern bir bakışı evlere taşıdı. Siyah, beyaz, turkuaz ve kobalt mavisi gibi güçlü renkler yan yana kullanılıyordu.
+
+              Köşe takımları, geometrik desenli halılar ve spot aydınlatmalar salonların görünümünü belirledi. 
+              Türkiye'de ekonominin dışa açılmasıyla birlikte ithal ürünler ve yeni mobilya modelleri pazara girdi. 
+              Renkli televizyon yayınlarının yaygınlaşması da salon düzenini ve ekran odaklı yaşamı etkilemeye devam etti.
+            </p>
+            <p><strong>Malzemeler:</strong> Parlak lake yüzeyler, krom ve paslanmaz çelik detaylar, füme cam sehpalar, deri döşemeler.</p>
+            <p><strong>Oda düzeni:</strong> Keskin hatlı köşe takımları, geometrik desenli halılar ve yüksek kontrastlı duvar vurguları.</p>
+            <p class="mb-2"><strong>Renk paleti:</strong> Siyah, saf beyaz, parlak turkuaz, kobalt mavisi</p>
+          </div>
+
+          <div class="asiyan-oda-kartlar">
+            <div class="asiyan-oda-kart">
+              <img src="img/80lerSalon.jpg" alt="1980'ler Salon Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1980’ler Salon</h3>
+                <p>Grafik desenler, cam-krom sehpa ve parlak yüzeylerle belirgin kontrastlar.</p>
+              </div>
+              <a href="Salon.html" class="asiyan-oda-btn">Salon ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/80lerMutfak.jpg" alt="1980'ler Mutfak Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1980’ler Mutfak</h3>
+                <p>Parlak beyaz kapaklar, siyah bordürler ve net geometrik karo düzeni.</p>
+              </div>
+              <a href="mutfakUrunler.html" class="asiyan-oda-btn">Mutfak ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/19080leryatakOdasi.jpg" alt="1980'ler Yatak Odası Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1980’ler Yatak Odası</h3>
+                <p>Kobalt ve krem kontrastı, lake komodinler ve keskin çizgili yerleşim.</p>
+              </div>
+              <a href="yatakOdasiUrunler.html" class="asiyan-oda-btn">Yatak odası ürünlerini gör</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 1990'ler -->
+      <article class="asiyan-donem-blok">
+        <div class="asiyan-blok-baslik">1990’lar: Sadeleşen hatlar, doğal tonlar</div>
+        <div class="asiyan-blok-icerik">
+          <div class="asiyan-donem-ozet">
+            <p>
+              1990'lar, 80'lerin gösterişli havasından uzaklaşıp sadeliğe dönülen bir dönemdi. 
+              Açık meşe ve kayın gibi hafif ahşaplar, ham keten kumaşlar, hasır ve jüt halılar ön plana çıktı. 
+              Taş grisi, adaçayı yeşili ve krem gibi yumuşak tonlar evlere sakin bir atmosfer getirdi. 
+              Minimalizm ve İskandinav sadeliği, gözü yormayan, ferah ve doğal ışığı seven bir yaşam anlayışını yaygınlaştırdı.
+
+              Bu dönemde hazır ve uygun fiyatlı mobilya fikri dünyada yaygınlaştı. 
+              Türkiye'de de alışveriş merkezlerinin çoğalması ve özel televizyon kanallarının yayına başlamasıyla, evlerdeki yaşam tarzı ve dekorasyon anlayışı çeşitlendi. 
+              Mutfaklarda krem ahşap kapaklar ve sade çizgiler çok tercih edildi.
+            </p>
+            <p><strong>Malzemeler:</strong> Açık meşe ve kayın ahşap, yıkanmış ham keten, hasır/jüt halılar, mat seramikler.</p>
+            <p><strong>Oda düzeni:</strong> Gösterişten uzak, ferah, gözü yormayan ve doğal ışığı içeri alan sakin yaşam alanları.</p>
+            <p class="mb-2"><strong>Renk paleti:</strong> Taş grisi, adaçayı yeşili, ham keten beji, açık meşe</p>
+          </div>
+
+          <div class="asiyan-oda-kartlar">
+            <div class="asiyan-oda-kart">
+              <img src="img/90larSalon.jpg" alt="1990'ler Salon Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1990’lar Salon</h3>
+                <p>Adaçayı-taş tonları, hasır halı ve doğal keten kumaşlarla ferah salon.</p>
+              </div>
+              <a href="Salon.html" class="asiyan-oda-btn">Salon ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/1990larmutfak.webp" alt="1990'ler Mutfak Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1990’lar Mutfak</h3>
+                <p>Krem ahşap kapaklar, yumuşak tonlar ve sakin aile mutfağı düzeni.</p>
+              </div>
+              <a href="mutfakUrunler.html" class="asiyan-oda-btn">Mutfak ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/90larYatak.jpg" alt="1990'ler Yatak Odası Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>1990’lar Yatak Odası</h3>
+                <p>Açık meşe mobilyalar, ham keten nevresimler ve sakin yatak odası.</p>
+              </div>
+              <a href="yatakOdasiUrunler.html" class="asiyan-oda-btn">Yatak odası ürünlerini gör</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2000'ler -->
+      <article class="asiyan-donem-blok">
+        <div class="asiyan-blok-baslik">2000’ler: Minimal ve işlevsel</div>
+        <div class="asiyan-blok-icerik">
+          <div class="asiyan-donem-ozet">
+            <p>
+              2000'ler, modern ve minimal çizgilerin evlere tamamen yerleştiği bir dönemdi. 
+              Koyu wenge kaplama, fırçalanmış alüminyum, temperli cam ve paslanmaz çelik gibi malzemeler dönemin simgesi haline geldi. 
+              Beyaz, antrasit gri ve koyu ahşap tonları yan yana kullanıldı. İnce ekranlı televizyonlar ve medya üniteleri, salon düzeninin merkezine yerleşti.
+
+              Modüler köşe koltuklar, gizli depolama çözümleri ve açık plan mutfaklar yaşam alanlarını daha düzenli ve pratik hale getirdi. 
+              Büyük mobilya zincirlerinin ve hazır mobilya seçeneklerinin artmasıyla, bu düzenli ve işlevsel görünüm Türkiye'de de çok daha geniş kesimlere ulaştı.
+            </p>
+            <p><strong>Malzemeler:</strong> Wenge koyu ahşap kaplama, fırçalanmış alüminyum, temperli cam, teknik dokuma kumaşlar.</p>
+            <p><strong>Oda düzeni:</strong> Modüler köşe koltuklar, gizli depolama çözümleri ve medya ünitesi odaklı net çizgiler.</p>
+            <p class="mb-2"><strong>Renk paleti:</strong> Soğuk beyaz, antrasit gri, koyu wenge, metalik gri</p>
+          </div>
+
+          <div class="asiyan-oda-kartlar">
+            <div class="asiyan-oda-kart">
+              <img src="img/2000lerSalon.jpg" alt="2000'ler Salon Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>2000’ler Salon</h3>
+                <p>Modüler köşe koltuk, koyu ahşap ve derli toplu medya/depolama çizgisi.</p>
+              </div>
+              <a href="Salon.html" class="asiyan-oda-btn">Salon ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/2000lerMutfak.jpg" alt="2000'ler Mutfak Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>2000’ler Mutfak</h3>
+                <p>Koyu wenge kapaklar, paslanmaz çelik ankastreler ve çizgisel düzen.</p>
+              </div>
+              <a href="mutfakUrunler.html" class="asiyan-oda-btn">Mutfak ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/2000lerYatak.jpg" alt="2000'ler Yatak Odası Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>2000’ler Yatak Odası</h3>
+                <p>Antrasit ve gri tekstiller, koyu ahşap karyola ve yalın yatak düzeni.</p>
+              </div>
+              <a href="yatakOdasiUrunler.html" class="asiyan-oda-btn">Yatak odası ürünlerini gör</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2010 ve Günümüz -->
+      <article class="asiyan-donem-blok">
+        <div class="asiyan-blok-baslik">2010 ve günümüz: Sürdürülebilir ve karma tarzlar</div>
+        <div class="asiyan-blok-icerik">
+          <div class="asiyan-donem-ozet">
+            <p>
+              2010'larla birlikte ev dizaynı daha kişisel, sürdürülebilir ve karma bir hale geldi. 
+              Masif meşe gibi doğal ahşaplar, bouclé ve keten dokular, el yapımı seramikler ve geri dönüştürülmüş malzemeler ön plana çıktı. Ekru, bej, zeytin yeşili ve toprak tonları "sıcak minimalizm" olarak adlandırılan sakin bir görünümü oluşturdu.
+              İç mekân bitkileri neredeyse her evin parçası oldu.
+
+              2020'den itibaren evde geçirilen sürenin artması, ev ofis köşelerini ve konforu daha önemli hale getirdi. 
+              Günümüzde insanlar farklı dönemlerin parçalarını bir arada kullanmayı tercih ediyor: bir 60'lar koltuğu, 80'ler sehpası ve modern bir halı aynı salonda uyum içinde durabiliyor. Eski mobilyaların yeniden keşfedilmesi, geçmişin tasarımlarını bugünün evlerine taşıyor.
+            </p>
+            <p><strong>Malzemeler:</strong> Masif doğal meşe, bouclé ve keten dokular, el yapımı seramikler, geri dönüştürülmüş doğal lifler.</p>
+            <p><strong>Oda düzeni:</strong> Sıcak minimalizm, iç mekân bitkileriyle nefes alan ve farklı dönem parçalarını harmanlayan düzen.</p>
+            <p class="mb-2"><strong>Renk paleti:</strong> Ekru, greige (gri-bej), zeytin yeşili, doğal meşe</p>
+          </div>
+
+          <div class="asiyan-oda-kartlar">
+            <div class="asiyan-oda-kart">
+              <img src="img/gunumuzSalon.jpg" alt="Günümüz Salon Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>Günümüz Salon</h3>
+                <p>Ekru ve meşe sıcaklığı, doğal dokular ve bitkilerle dengeli yaşam alanı.</p>
+              </div>
+              <a href="Salon.html" class="asiyan-oda-btn">Salon ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/mutfakgunumuz.jpg" alt="Günümüz Mutfak Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>Günümüz Mutfak</h3>
+                <p>Beyaz üst dolaplar, açık meşe ve doğal dokularla sıcak mutfak kurgusu.</p>
+              </div>
+              <a href="mutfakUrunler.html" class="asiyan-oda-btn">Mutfak ürünlerini gör</a>
+            </div>
+
+            <div class="asiyan-oda-kart">
+              <img src="img/gunumuzYatak.jpg" alt="Günümüz Yatak Odası Tasarımı">
+              <div class="asiyan-oda-govde">
+                <h3>Günümüz Yatak Odası</h3>
+                <p>Zeytin yeşili ve ekru ketenler, doğal ahşap ve huzurlu bitki detayları.</p>
+              </div>
+              <a href="yatakOdasiUrunler.html" class="asiyan-oda-btn">Yatak odası ürünlerini gör</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- Dönemsel Bloklar End -->
+   <!-- Rakamlarla Aşiyan Start -->
+<section class="py-5" id="rakamlarla-asiyan" aria-labelledby="rakamBaslik">
+  <div class="container">
+    <h2 id="rakamBaslik" class="mb-2">Rakamlarla Aşiyan</h2>
+    <p class="mb-4">Dönemsel ev dizaynı ve koleksiyon seçkimizin sayıları, ziyaretçi ilgisi ve büyüme grafiği.</p>
+
+    <!-- Sayı kutuları (animasyonlu) -->
+    <div class="row g-3 mb-4">
+      <div class="col-6 col-lg-3">
+        <article class="asiyan-sayi-kutu h-100">
+          <div class="asiyan-sayi-deger"><span class="sayac" data-hedef="1240">1000+</span></div>
+          <div class="asiyan-sayi-etiket">Mutlu Müşteri</div>
+          <small>Evinin ruhunu Aşiyan ile yenileyen kullanıcı</small>
+        </article>
+      </div>
+      <div class="col-6 col-lg-3">
+        <article class="asiyan-sayi-kutu h-100">
+          <div class="asiyan-sayi-deger"><span class="sayac" data-hedef="6">6</span></div>
+          <div class="asiyan-sayi-etiket">Dönem Rehberi</div>
+          <small>1960'lardan günümüze malzeme ve oda kurgusu</small>
+        </article>
+      </div>
+      <div class="col-6 col-lg-3">
+        <article class="asiyan-sayi-kutu h-100">
+          <div class="asiyan-sayi-deger"><span class="sayac" data-hedef="86">100+</span></div>
+          <div class="asiyan-sayi-etiket">Ürün Çeşidi</div>
+          <small>Salon, mutfak ve yatak odası seçki parçaları</small>
+        </article>
+      </div>
+      <div class="col-6 col-lg-3">
+        <article class="asiyan-sayi-kutu h-100">
+          <div class="asiyan-sayi-deger"><span class="sayac" data-hedef="18">18</span></div>
+          <div class="asiyan-sayi-etiket">Örnek Oda</div>
+          <small>Her dönem için ayrı kurgulanmış yaşam alanı</small>
+        </article>
+      </div>
+    </div>
+
+    <!-- Grafikler -->
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="asiyan-grafik-kutu h-100">
+      <h3 class="asiyan-grafik-baslik">Dönemlere Göre İlgi Oranı (%)</h3>
+      <div class="asiyan-canvas-kap">
+        <canvas id="grafikDonem" role="img"
+          aria-label="Çubuk grafik: 1960'lar yüzde 16, 1970'ler yüzde 26, 1980'ler yüzde 18, 1990'lar yüzde 14, 2000'ler yüzde 10, günümüz yüzde 16."></canvas>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="asiyan-grafik-kutu h-100">
+      <h3 class="asiyan-grafik-baslik">Oda Türüne Göre Ürün Sayısı</h3>
+      <div class="asiyan-canvas-kap">
+        <canvas id="grafikUrun" role="img"
+          aria-label="Çubuk grafik: 34 salon, 27 mutfak, 25 yatak odası ürünü."></canvas>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="asiyan-grafik-kutu h-100">
+      <h3 class="asiyan-grafik-baslik">Yıllara Göre Mutlu Müşteri</h3>
+      <div class="asiyan-canvas-kap">
+        <canvas id="grafikMusteri" role="img"
+          aria-label="Çubuk grafik: 2022'de 180, 2023'te 390, 2024'te 640, 2025'te 930, 2026'da 1240 müşteri."></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+
+<style>
+.asiyan-canvas-kap { position: relative; height: 300px; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+<!-- Rakamlarla Aşiyan End -->
+
+    
+<!-- Footer Start -->
+<div class="container-fluid bg-dark text-white-50 footer pt-5" id="footer-harita">
+  <div class="container py-5">
+    <div class="row g-5">
+      <div class="col-md-6 col-lg-3">
+        <a href="index.html" class="d-inline-block mb-3 text-decoration-none">
+          <img src="img/logo.png" alt="Aşiyan Logo" class="img-fluid" style="max-width: 150px;">
+        </a>
+        <p class="mb-0">
+          1960’lardan günümüze ev dizaynının malzemelerini, renklerini ve yaşam alanı kurgularını bir araya getiren dönemsel tasarım seçkisi.
+        </p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bize Ulaşın</h3>
+        <p><i class="fa fa-map-marker-alt me-3" aria-hidden="true"></i>Kocaeli / İzmit</p>
+        <p><i class="fa fa-phone-alt me-3" aria-hidden="true"></i>0222 111 33 44</p>
+        <p class="mb-0"><i class="fa fa-envelope me-3" aria-hidden="true"></i>melomedya@asiyan.com</p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Hızlı Bağlantılar</h3>
+        <a class="btn btn-link" href="index.html">Ana Sayfa</a>
+        <a class="btn btn-link" href="#duyurular">Duyurular</a>
+        <a class="btn btn-link" href="#donem-katalogu">Dönemler</a>
+        <a class="btn btn-link" href="#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bizi Takip Edin</h3>
+        <p class="small mb-3">Yeni dönem koleksiyonları ve duyurular için kanallarımız:</p>
+        <div class="d-flex pt-1">
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2" href="index.html" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  <div class="container">
+    <div class="copyright">
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          © <a class="border-bottom" href="index.html">Aşiyan</a>, Tüm Hakları Saklıdır.
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="footer-menu">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="#duyurular">Duyurular</a>
+            <a href="#donem-katalogu">Katalog</a>
+            <a href="#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#!" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+</body>
+
+</html>

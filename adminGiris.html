@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>Admin Girişi - Aşiyan</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="robots" content="noindex, nofollow">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body style="background-color:#EFE8DD;">
+<div class="container d-flex align-items-center justify-content-center" style="min-height:100vh;">
+  <div class="bg-white rounded-3 shadow-sm p-4 w-100" style="max-width:380px;">
+    <h1 class="h4 mb-3">Admin Girişi</h1>
+    <div id="hata" class="alert alert-danger py-2 d-none" role="alert">Kullanıcı adı veya şifre hatalı.</div>
+    <div class="mb-3">
+      <label for="kullanici" class="form-label">Kullanıcı adı</label>
+      <input type="text" id="kullanici" class="form-control" autocomplete="username">
+    </div>
+    <div class="mb-3">
+      <label for="sifre" class="form-label">Şifre</label>
+      <input type="password" id="sifre" class="form-control" autocomplete="current-password">
+    </div>
+    <button type="button" id="girisBtn" class="btn btn-dark w-100">Giriş Yap</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var KULLANICI = 'admin';
+  var SIFRE = '1234';
+
+  function gir() {
+    var k = document.getElementById('kullanici').value.trim();
+    var s = document.getElementById('sifre').value;
+    if (k === KULLANICI && s === SIFRE) {
+      try { sessionStorage.setItem('asiyanAdmin', '1'); } catch (e) {}
+      // Sadece "dosya-adi.html" biçimindeki dönüşlere izin ver
+      var donus = new URLSearchParams(location.search).get('donus') || '';
+      location.href = /^[\w\-]+\.html$/.test(donus) ? donus : 'admin.html';
+    } else {
+      document.getElementById('hata').classList.remove('d-none');
+    }
+  }
+
+  document.getElementById('girisBtn').addEventListener('click', gir);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter') gir(); });
+})();
+</script>
+</body>
+</html>

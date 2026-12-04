@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Aşiyan- Dönemsel Ev Tasarımı</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Space+Grotesk&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/kayit.css" rel="stylesheet">
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+        <!-- Navbar Start -->
+<div class="navbar navbar-expand-lg sticky-top" style="background-color: #EFE8DD;">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">
+            <img src="img/logo.png" alt="Aşiyan Logo" class="me-2" style="width: 120; height: 70px;">
+        </a>
+        <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse" aria-controls="navbarCollapse"
+            aria-expanded="false" aria-label="Menüyü aç/kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto">
+                <a href="index.html" class="nav-item nav-link active" aria-current="page">Ana Sayfa</a>
+                <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Ürünlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="Salon.html" class="dropdown-item">Salon</a>
+                        <a href="mutfakUrunler.html" class="dropdown-item">Mutfak</a>
+                        <a href="yatakOdasiUrunler.html" class="dropdown-item">Yatak Odası</a>
+                    </div>
+                </div>
+                
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Birimlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="tasarimbirimi.html" class="dropdown-item">Tasarım</a>
+                        <a href="uretimbirimi.html" class="dropdown-item">Üretim</a>
+                    </div>
+                </div>
+
+                <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+                <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+            </div>
+
+            <div class="navbar-auth d-flex gap-2">
+                <a href="GirisYap.html" class="btn btn-outline-primary">Giriş Yap</a>
+                <a href="Kaydol.html" class="btn btn-primary">Üye Ol</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid pb-5 bg-primary hero-header">
+        <div class="container py-5">
+            <div class="row g-3 align-items-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-1 mb-0 animated slideInLeft">Giriş Yap</h1>
+                </div>
+                <div class="col-lg-6 animated slideInRight">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-end mb-0">
+                            <li class="breadcrumb-item"><a class="text-primary" href="#!">Ana Sayfa</a></li>
+                            <li class="breadcrumb-item text-secondary active" aria-current="page">Giriş Yap</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Giriş Formu Start -->
+    <section class="asiyan-auth" aria-labelledby="girisBaslik">
+        <div class="container">
+            <div class="asiyan-auth-kart">
+                <h1 id="girisBaslik" class="h3 mb-1">Hoş Geldiniz</h1>
+                <p class="mb-4">Hesabınıza giriş yaparak dönem koleksiyonlarımıza göz atın.</p>
+
+                <form class="asiyan-auth-form" id="girisFormu" data-basari="Giriş başarılı. Ana sayfaya yönlendiriliyorsunuz..." data-yonlendir="index.html" novalidate>
+                    <div class="form-floating mb-3">
+                        <input type="email" class="form-control" id="girisEposta" name="eposta" placeholder="E-posta" autocomplete="email" required>
+                        <label for="girisEposta">E-posta Adresiniz</label>
+                        <div class="invalid-feedback">Lütfen geçerli bir e-posta adresi girin.</div>
+                    </div>
+
+                    <div class="form-floating mb-2">
+                        <input type="password" class="form-control" id="girisSifre" name="sifre" placeholder="Şifre" autocomplete="current-password" minlength="8" data-sifre required>
+                        <label for="girisSifre">Şifreniz</label>
+                        <div class="invalid-feedback">Şifre en az 8 karakter olmalıdır.</div>
+                    </div>
+
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="checkbox" id="girisGoster" data-sifre-goster>
+                        <label class="form-check-label" for="girisGoster">Şifreyi göster</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 py-3">Giriş Yap</button>
+
+                    <div id="authMesaj" class="asiyan-auth-mesaj" role="status" aria-live="polite"></div>
+                </form>
+
+                <p class="text-center mt-4 mb-0">Hesabınız yok mu? <a href="Kaydol.html" class="asiyan-auth-link">Üye Olun</a></p>
+            </div>
+        </div>
+    </section>
+    <!-- Giriş Formu End -->
+
+
+    <!-- Footer Start -->
+<div class="container-fluid bg-dark text-white-50 footer pt-5" id="footer-harita">
+  <div class="container py-5">
+    <div class="row g-5">
+      <div class="col-md-6 col-lg-3">
+        <a href="index.html" class="d-inline-block mb-3 text-decoration-none">
+          <img src="img/logo.png" alt="Aşiyan Logo" class="img-fluid" style="max-width: 150px;">
+        </a>
+        <p class="mb-0">
+          1960’lardan günümüze ev dizaynının malzemelerini, renklerini ve yaşam alanı kurgularını bir araya getiren dönemsel tasarım seçkisi.
+        </p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bize Ulaşın</h3>
+        <p><i class="fa fa-map-marker-alt me-3" aria-hidden="true"></i>Kocaeli / İzmit</p>
+        <p><i class="fa fa-phone-alt me-3" aria-hidden="true"></i>0222 111 33 44</p>
+        <p class="mb-0"><i class="fa fa-envelope me-3" aria-hidden="true"></i>melomedya@asiyan.com</p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Hızlı Bağlantılar</h3>
+        <a class="btn btn-link" href="index.html">Ana Sayfa</a>
+        <a class="btn btn-link" href="#duyurular">Duyurular</a>
+        <a class="btn btn-link" href="#donem-katalogu">Dönemler</a>
+        <a class="btn btn-link" href="#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bizi Takip Edin</h3>
+        <p class="small mb-3">Yeni dönem koleksiyonları ve duyurular için kanallarımız:</p>
+        <div class="d-flex pt-1">
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2" href="index.html" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  <div class="container">
+    <div class="copyright">
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          © <a class="border-bottom" href="index.html">Aşiyan</a>, Tüm Hakları Saklıdır.
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="footer-menu">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="#duyurular">Duyurular</a>
+            <a href="#donem-katalogu">Katalog</a>
+            <a href="#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#!" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+     <script src="js/kayit.js"></script> 
+    <script src="js/main.js"></script>
+</body>
+
+</html>

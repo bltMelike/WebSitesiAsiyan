@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Mutfak Ürünlerimiz - Aşiyan</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Aşiyan mutfak ürünleri: 1960'lardan günümüze dönemsel masa, sandalye, servis arabası ve mutfak aksesuarları." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Space+Grotesk&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="visually-hidden">Yükleniyor...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+<div class="navbar navbar-expand-lg sticky-top" style="background-color: #EFE8DD;">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">
+            <img src="img/logo.png" alt="Aşiyan Logo" class="me-2" style="width: 120px; height: 70px;">
+        </a>
+        <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse" aria-controls="navbarCollapse"
+            aria-expanded="false" aria-label="Menüyü aç/kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto">
+                <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+                <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" aria-expanded="false">Ürünlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="Salon.html" class="dropdown-item">Salon</a>
+                        <a href="mutfakUrunler.html" class="dropdown-item active" aria-current="page">Mutfak</a>
+                        <a href="yatakOdasiUrunler.html" class="dropdown-item">Yatak Odası</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <a href="#!" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Birimlerimiz</a>
+                    <div class="dropdown-menu bg-light mt-2">
+                        <a href="tasarimbirimi.html" class="dropdown-item">Tasarım</a>
+                        <a href="uretimbirimi.html" class="dropdown-item">Üretim</a>
+                    </div>
+                </div>
+
+                <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+                <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+            </div>
+
+            <div class="navbar-auth d-flex gap-2">
+                <a href="GirisYap.html" class="btn btn-outline-primary">Giriş Yap</a>
+                <a href="Kaydol.html" class="btn btn-primary">Üye Ol</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid pb-5 bg-primary hero-header">
+        <div class="container py-5">
+            <div class="row g-3 align-items-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-1 mb-0 animated slideInLeft">Mutfak Ürünlerimiz</h1>
+                </div>
+                <div class="col-lg-6 animated slideInRight">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-end mb-0">
+                            <li class="breadcrumb-item"><a class="text-primary" href="index.html">Ana Sayfa</a></li>
+                            <li class="breadcrumb-item text-secondary">Ürünlerimiz</li>
+                            <li class="breadcrumb-item text-secondary active" aria-current="page">Mutfak</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+<section class="asiyan-urun-sayfa">
+  <div class="container">
+    <div class="row g-4">
+
+      <aside class="col-sm-4 col-lg-3">
+        <nav class="asiyan-donem-menu" id="donemMenu" aria-label="Dönemler">
+          <h2>Mutfak Ürünlerimiz</h2>
+          <a href="#donem-1960" class="aktif">1960'lar esintili Mutfak Ürünlerimiz</a>
+          <a href="#donem-1970">1970'ler esintili Mutfak Ürünlerimiz</a>
+          <a href="#donem-1980">1980'ler esintili Mutfak Ürünlerimiz</a>
+          <a href="#donem-1990">1990'lar esintili Mutfak Ürünlerimiz</a>
+          <a href="#donem-2000">2000'ler esintili Mutfak Ürünlerimiz</a>
+          <a href="#donem-gunumuz">Günümüz esintili Mutfak Ürünlerimiz</a>
+        </nav>
+      </aside>
+
+      <main class="col-sm-8 col-lg-9">
+
+        <!-- ================= 1960'lar ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1960" aria-labelledby="baslik-1960">
+          <h2 id="baslik-1960" class="h3 mb-3">1960'lar esintili Mutfak Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/60larMutfak (1).png" alt="Krom Çerçeveli Servis Arabası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1960'lar</small>
+                <h3>Krom Çerçeveli Servis Arabası</h3>
+                <p>Ceviz kenarlı üç katlı rafları ve tekerlekleriyle krom çerçeveli servis arabası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Krom, ceviz kaplama</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/60larMutfak (2).png" alt="Ceviz Yemek Masası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1960'lar</small>
+                <h3>Ceviz Yemek Masası</h3>
+                <p>Konik ayaklı, sade hatlı ve geniş tablalı ceviz yemek masası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Ceviz kaplama</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/60larMutfak (3).png" alt="Kıvrık Kontrplak Sandalye Seti" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1960'lar</small>
+                <h3>Kıvrık Kontrplak Sandalye Seti</h3>
+                <p>Kıvrılmış ceviz kaplama kontrplak oturumlu, ince krom ayaklı sandalyeler.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Kontrplak, krom ayak</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 1970'ler ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1970" aria-labelledby="baslik-1970">
+          <h2 id="baslik-1970" class="h3 mb-3">1970'ler esintili Mutfak Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/70lerMutfak1.png" alt="Kütük Tablalı Ceviz Yemek Masası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1970'ler</small>
+                <h3>Kütük Tablalı Ceviz Yemek Masası</h3>
+                <p>Doğal kenarlı koyu ceviz tablası ve kavisli ayaklarıyla masif görünümlü masa.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif ceviz</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/70lerMutfak2.png" alt="Hasır Sırtlı Rattan Sandalye" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1970'ler</small>
+                <h3>Hasır Sırtlı Rattan Sandalye</h3>
+                <p>Doğal rattan iskeleti ve hasır sırt detayıyla hafif görünümlü sandalyeler.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Rattan, hasır</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/70lerMutfak3.png" alt="Rattan Sarkıt Avize" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1970'ler</small>
+                <h3>Rattan Sarkıt Avize</h3>
+                <p>Örgü rattan gövdesiyle sıcak ışık dağıtan sarkıt avize.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Rattan</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 1980'ler ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1980" aria-labelledby="baslik-1980">
+          <h2 id="baslik-1980" class="h3 mb-3">1980'ler esintili Mutfak Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/80lerMutfak (1).png" alt="Gri Seramik Yemek Takımı" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1980'ler</small>
+                <h3>Gri Seramik Yemek Takımı</h3>
+                <p>Mat gri tabak ve kaselerden oluşan sade, istiflenebilir yemek takımı.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Seramik</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/80lerMutfak (2).png" alt="Yuvarlak Beyaz Yemek Masası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1980'ler</small>
+                <h3>Yuvarlak Beyaz Yemek Masası</h3>
+                <p>Beyaz yuvarlak tablası ve huş ağacı ayaklarıyla küçük mutfaklara uygun masa.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Lake tabla, huş ayak</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/80lerMutfak (3).png" alt="Siyah Metal Servis Arabası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1980'ler</small>
+                <h3>Siyah Metal Servis Arabası</h3>
+                <p>Üç katlı, tekerlekli ve siyah metal pratik servis arabası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Boyalı metal</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 1990'lar ================= -->
+        <section class="asiyan-donem-bolum" id="donem-1990" aria-labelledby="baslik-1990">
+          <h2 id="baslik-1990" class="h3 mb-3">1990'lar esintili Mutfak Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/90larMutfak (1).png" alt="Çam Mutfak Arabası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1990'lar</small>
+                <h3>Çam Mutfak Arabası</h3>
+                <p>Çekmeceli, raflı ve tekerlekli; ahşap tezgâhlı doğal çam mutfak arabası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif çam</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/90larMutfak (2).png" alt="Çam Yemek Masası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1990'lar</small>
+                <h3>Çam Yemek Masası</h3>
+                <p>Doğal çam tonlu, sade çizgili dikdörtgen yemek masası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif çam</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/90larMutfak (3).png" alt="Çıtalı Sırtlı Çam Sandalye" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">1990'lar</small>
+                <h3>Çıtalı Sırtlı Çam Sandalye</h3>
+                <p>Düz çıtalı sırtı ve doğal çam tonuyla sade mutfak sandalyesi.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif çam</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= 2000'ler ================= -->
+        <section class="asiyan-donem-bolum" id="donem-2000" aria-labelledby="baslik-2000">
+          <h2 id="baslik-2000" class="h3 mb-3">2000'ler esintili Mutfak Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2000lerMutfak (1).png" alt="Nane Yeşili Servis Arabası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">2000'ler</small>
+                <h3>Nane Yeşili Servis Arabası</h3>
+                <p>Üç katlı, tekerlekli ve nane yeşili metal servis arabası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Boyalı metal</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2000lerMutfak (2).png" alt="Krom Ayaklı Beyaz Masa" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">2000'ler</small>
+                <h3>Krom Ayaklı Beyaz Masa</h3>
+                <p>Beyaz kare tablası ve ince krom ayaklarıyla minimal mutfak masası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Lake tabla, krom ayak</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2000lerMutfak (3).png" alt="Şeffaf Konsol Sandalye" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">2000'ler</small>
+                <h3>Şeffaf Konsol Sandalye</h3>
+                <p>Şeffaf oturumu ve krom konsol ayağıyla hafif görünümlü sandalye.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Akrilik, krom</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================= Günümüz ================= -->
+        <section class="asiyan-donem-bolum" id="donem-gunumuz" aria-labelledby="baslik-gunumuz">
+          <h2 id="baslik-gunumuz" class="h3 mb-3">Günümüz esintili Mutfak Ürünlerimiz</h2>
+          <div class="asiyan-urun-grid">
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2010larMutfak (1).png" alt="Koyu Kahve Bar Taburesi Çifti" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">Günümüz</small>
+                <h3>Koyu Kahve Bar Taburesi Çifti</h3>
+                <p>Sırt destekli koyu kahve oturumlu, mat metal ayaklı bar taburesi ikilisi.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Metal, ahşap esaslı oturum</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2010larMutfak (2).png" alt="Koyu Kahve Açılır Yemek Masası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">Günümüz</small>
+                <h3>Koyu Kahve Açılır Yemek Masası</h3>
+                <p>Ek tablalarla genişleyebilen koyu kahve yemek masası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Ahşap esaslı panel, koyu kaplama</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+            <article class="asiyan-duyuru-kart">
+              <div>
+                <div class="asiyan-urun-gorsel"><i class="bi bi-image" aria-hidden="true"></i><img src="img/urunler/2010larMutfak (3).png" alt="Ahşap Tezgâhlı Mutfak Adası" loading="lazy" onerror="this.remove()"></div>
+                <small class="asiyan-tarih">Günümüz</small>
+                <h3>Ahşap Tezgâhlı Mutfak Adası</h3>
+                <p>Doğal ahşap tezgâhı, açık rafları ve baharat rafıyla koyu gri mutfak adası.</p>
+                <p class="small mb-3"><strong>Malzeme:</strong> Masif ahşap tezgâh, boyalı gövde</p>
+              </div>
+              <a class="asiyan-detay-btn" href="iletisim.html">Bilgi al</a>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer Start -->
+<div class="container-fluid bg-dark text-white-50 footer pt-5" id="footer-harita">
+  <div class="container py-5">
+    <div class="row g-5">
+      <div class="col-md-6 col-lg-3">
+        <a href="index.html" class="d-inline-block mb-3 text-decoration-none">
+          <img src="img/logo.png" alt="Aşiyan Logo" class="img-fluid" style="max-width: 150px;">
+        </a>
+        <p class="mb-0">
+          1960’lardan günümüze ev dizaynının malzemelerini, renklerini ve yaşam alanı kurgularını bir araya getiren dönemsel tasarım seçkisi.
+        </p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bize Ulaşın</h3>
+        <p><i class="fa fa-map-marker-alt me-3" aria-hidden="true"></i>Kocaeli / İzmit</p>
+        <p><i class="fa fa-phone-alt me-3" aria-hidden="true"></i>0222 111 33 44</p>
+        <p class="mb-0"><i class="fa fa-envelope me-3" aria-hidden="true"></i>melomedya@asiyan.com</p>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Hızlı Bağlantılar</h3>
+        <a class="btn btn-link" href="index.html">Ana Sayfa</a>
+        <a class="btn btn-link" href="index.html#duyurular">Duyurular</a>
+        <a class="btn btn-link" href="index.html#donem-katalogu">Dönemler</a>
+        <a class="btn btn-link" href="index.html#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <h3 class="h5 text-white mb-4">Bizi Takip Edin</h3>
+        <p class="small mb-3">Yeni dönem koleksiyonları ve duyurular için kanallarımız:</p>
+        <div class="d-flex pt-1">
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2 me-2" href="index.html" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-primary btn-square border-2" href="index.html" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="copyright">
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          © <a class="border-bottom" href="index.html">Aşiyan</a>, Tüm Hakları Saklıdır.
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="footer-menu">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="index.html#duyurular">Duyurular</a>
+            <a href="index.html#donem-katalogu">Katalog</a>
+            <a href="index.html#rakamlarla-asiyan">Rakamlarla Aşiyan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#!" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Yukarı çık"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

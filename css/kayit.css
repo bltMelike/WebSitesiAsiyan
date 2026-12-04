@@ -1,0 +1,53 @@
+/*** Giriş Yap / Üye Ol sayfaları ***/
+.asiyan-auth {
+    padding: 4rem 0;
+}
+
+.asiyan-auth-kart {
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: #F6F1E6;
+    border: 1px solid rgba(11, 90, 93, 0.24);
+    border-top: 4px solid #0B5A5D;
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.asiyan-auth-kart h2 {
+    color: #0B5A5D;
+}
+
+.asiyan-auth-link {
+    color: #0B5A5D;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.asiyan-auth-link:hover {
+    color: #D49B2A;
+}
+
+/* Gönderim sonrası bilgi mesajı */
+.asiyan-auth-mesaj {
+    margin-top: 1rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.asiyan-auth-mesaj.basarili {
+    padding: .7rem 1rem;
+    background-color: #5E6B47;
+    color: #FFFFFF;
+    border-radius: 5px;
+}
+
+/* Alan odağı: marka rengi */
+.asiyan-auth-kart .form-control:focus {
+    border-color: #0B5A5D;
+    box-shadow: 0 0 0 .2rem rgba(11, 90, 93, 0.2);
+}
+
+@media (max-width: 575.98px) {
+    .asiyan-auth { padding: 2rem 0; }
+    .asiyan-auth-kart { padding: 1.5rem 1.15rem; }
+}

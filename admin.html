@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Aşiyan Yönetim Paneli</title>
+<style>
+:root{
+  --krem:#EFE8DD; --petrol:#0B5A5D; --turkuaz:#1D8A8E; --hardal:#D49B2A;
+  --zeytin:#5E6B47; --koyu:#1C1F22; --beyaz:#fff; --cizgi:#d8cfbf;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:var(--krem);color:var(--koyu);display:flex;min-height:100vh}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hardal);outline-offset:2px}
+
+/* Yan menü */
+aside{width:240px;background:var(--koyu);color:#fff;padding:1.5rem 1rem;flex-shrink:0}
+aside h1{font-size:1.4rem;margin:0 0 .25rem;letter-spacing:.08em}
+aside small{color:#c9c2b5;display:block;margin-bottom:1.5rem}
+aside button{display:block;width:100%;text-align:left;background:none;border:0;color:#fff;padding:.7rem .9rem;margin-bottom:.3rem;font:inherit;cursor:pointer;border-left:4px solid transparent}
+aside button:hover{background:rgba(255,255,255,.08)}
+aside button[aria-selected="true"]{background:var(--petrol);border-left-color:var(--hardal)}
+
+/* İçerik */
+main{flex:1;padding:2rem;min-width:0}
+main h2{margin:0 0 .25rem;color:var(--petrol)}
+.alt{margin:0 0 1.5rem;color:#4a4a4a}
+section[hidden]{display:none}
+.kart{background:var(--beyaz);border:1px solid var(--cizgi);border-top:4px solid var(--petrol);padding:1.25rem;margin-bottom:1.5rem}
+.kart h3{margin:0 0 1rem;font-size:1.1rem}
+.izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.tam{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:.3rem}
+input,textarea,select{width:100%;padding:.6rem .7rem;border:1px solid #9a9184;background:#fff;font:inherit;color:var(--koyu)}
+input[type=file]{padding:.45rem}
+textarea{min-height:110px;resize:vertical}
+.ipucu{font-size:.8rem;color:#555;margin-top:.2rem}
+.btn{background:var(--petrol);color:#fff;border:0;padding:.65rem 1.3rem;font:inherit;font-weight:600;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--turkuaz)}
+.btn-sil{background:none;border:1px solid #9b2c2c;color:#9b2c2c;padding:.3rem .7rem;cursor:pointer;font:inherit}
+.btn-sil:hover{background:#9b2c2c;color:#fff}
+.bildirim{display:none;margin-top:1rem;padding:.7rem 1rem;background:var(--zeytin);color:#fff}
+.bildirim.acik{display:block}
+
+/* Tablo */
+.tablo-kap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:.65rem .75rem;border-bottom:1px solid var(--cizgi);vertical-align:top}
+th{background:var(--krem);font-size:.85rem;text-transform:uppercase;letter-spacing:.04em}
+.etiket{display:inline-block;background:var(--hardal);color:var(--koyu);padding:.05rem .5rem;font-size:.78rem;margin:0 .25rem .25rem 0}
+
+@media (max-width:800px){
+  body{flex-direction:column}
+  aside{width:100%;padding:1rem;display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
+  aside h1{width:100%} aside small{width:100%;margin-bottom:.5rem}
+  aside button{width:auto;margin:0}
+  main{padding:1rem}
+}
+</style>
+</head>
+<body>
+
+<aside>
+  <h1>AŞİYAN</h1>
+  <small>Yönetim Paneli</small>
+  <nav role="tablist" aria-label="Yönetim bölümleri">
+    <button role="tab" aria-selected="true" data-hedef="duyurular">Duyurular</button>
+    <button role="tab" aria-selected="false" data-hedef="urunler">Ürünler / Slider</button>
+    <button role="tab" aria-selected="false" data-hedef="sayfalar">Sayfa İçerikleri</button>
+    <button type="button" id="cikisBtn">Çıkış</button>
+  </nav>
+</aside>
+
+<main>
+
+<!-- ===== DUYURULAR ===== -->
+<section id="duyurular" role="tabpanel">
+  <h2>Duyurular</h2>
+  <p class="alt">Ana sayfadaki duyuru kartlarına ve modal pencereye yansıyacak içerikler.</p>
+
+  <form class="kart" id="duyuruForm">
+    <h3>Yeni duyuru ekle</h3>
+    <div class="izgara">
+      <div class="tam"><label for="dBaslik">Başlık</label><input id="dBaslik" required></div>
+      <div><label for="dTarih">Tarih</label><input id="dTarih" type="date" required></div>
+      <div class="tam"><label for="dIcerik">İçerik</label><textarea id="dIcerik" required></textarea></div>
+      <div><label for="dResim">Resim</label><input id="dResim" type="file" accept="image/*"><div class="ipucu">JPG, PNG, WEBP</div></div>
+      <div><label for="dPdf">PDF belgesi</label><input id="dPdf" type="file" accept=".pdf,application/pdf"></div>
+      <div><label for="dWord">Word belgesi</label><input id="dWord" type="file" accept=".doc,.docx"></div>
+    </div>
+    <p><button class="btn" type="submit">Duyuruyu kaydet</button></p>
+    <div class="bildirim" id="dBildirim" role="status"></div>
+  </form>
+
+  <div class="kart">
+    <h3>Yayındaki duyurular <small>(en yeniden en eskiye)</small></h3>
+    <div class="tablo-kap"><table>
+      <thead><tr><th>Tarih</th><th>Başlık</th><th>Ekler</th><th>İşlem</th></tr></thead>
+      <tbody id="dTablo">
+        <tr data-tarih="2026-11-27"><td>27.11.2026</td><td>Efsane Cuma: seçili ürünlerde %30 indirim</td><td><span class="etiket">Resim</span></td><td><button class="btn-sil" type="button">Sil</button></td></tr>
+        <tr data-tarih="2026-11-18"><td>18.11.2026</td><td>1970'ler koleksiyonu yayında</td><td><span class="etiket">PDF</span></td><td><button class="btn-sil" type="button">Sil</button></td></tr>
+        <tr data-tarih="2026-11-05"><td>05.11.2026</td><td>Ücretsiz dönem danışmanlığı başladı</td><td>-</td><td><button class="btn-sil" type="button">Sil</button></td></tr>
+        <tr data-tarih="2026-10-22"><td>22.10.2026</td><td>Yeni showroom kapılarını açtı</td><td><span class="etiket">Resim</span></td><td><button class="btn-sil" type="button">Sil</button></td></tr>
+        <tr data-tarih="2026-10-10"><td>10.10.2026</td><td>80'ler sehpa serisi stoklarda</td><td><span class="etiket">Word</span></td><td><button class="btn-sil" type="button">Sil</button></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ===== ÜRÜNLER ===== -->
+<section id="urunler" role="tabpanel" hidden>
+  <h2>Ürünler / Slider</h2>
+  <p class="alt">Ürün detay sayfasında ve ana sayfa sliderında gösterilecek bilgiler.</p>
+
+  <form class="kart" id="urunForm">
+    <h3>Yeni ürün ekle</h3>
+    <div class="izgara">
+      <div><label for="uAd">Ürün adı</label><input id="uAd" required></div>
+      <div><label for="uKategori">Kategori</label>
+        <select id="uKategori"><option>Salon</option><option>Mutfak</option><option>Yatak Odası</option></select></div>
+      <div><label for="uDonem">Dönem</label>
+        <select id="uDonem"><option>1960'lar</option><option>1970'ler</option><option>1980'ler</option><option>1990'lar</option><option>2000'ler</option><option>Günümüz</option></select></div>
+      <div><label for="uFiyat">Ücret (₺)</label><input id="uFiyat" type="number" min="0" step="0.01" required></div>
+      <div class="tam"><label for="uOzellik">Kısa açıklama (slider yazısı)</label><input id="uOzellik" maxlength="80"></div>
+      <div class="tam"><label for="uAciklama">Detaylı açıklama ve özellikler</label><textarea id="uAciklama"></textarea></div>
+      <div class="tam"><label for="uResim">Ürün görselleri</label><input id="uResim" type="file" accept="image/*" multiple><div class="ipucu">Birden fazla görsel seçilebilir.</div></div>
+      <div class="tam"><label><input id="uSlider" type="checkbox" style="width:auto"> Ana sayfa sliderında göster</label></div>
+    </div>
+    <p><button class="btn" type="submit">Ürünü kaydet</button></p>
+    <div class="bildirim" id="uBildirim" role="status"></div>
+  </form>
+
+  <div class="kart">
+    <h3>Kayıtlı ürünler</h3>
+    <div class="tablo-kap"><table>
+      <thead><tr><th>Ürün</th><th>Kategori</th><th>Dönem</th><th>Ücret</th><th>Slider</th><th>İşlem</th></tr></thead>
+      <tbody id="uTablo">
+        <tr><td>1960'lar Salon Takımı</td><td>Salon</td><td>1960'lar</td><td>₺00.000</td><td>Evet</td><td><button class="btn-sil" type="button">Sil</button></td></tr>
+        <tr><td>1990'lar Mutfak</td><td>Mutfak</td><td>1990'lar</td><td>₺00.000</td><td>Evet</td><td><button class="btn-sil" type="button">Sil</button></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ===== SAYFALAR ===== -->
+<section id="sayfalar" role="tabpanel" hidden>
+  <h2>Sayfa İçerikleri</h2>
+  <p class="alt">Kurumsal sayfaların metinlerini düzenleyin.</p>
+
+  <form class="kart" id="sayfaForm">
+    <h3>Sayfa metnini düzenle</h3>
+    <div class="izgara">
+      <div><label for="sSecim">Sayfa</label>
+        <select id="sSecim"><option>Hakkımızda</option><option>Misyon-Vizyon</option><option>Birimlerimiz</option><option>İletişim</option></select></div>
+      <div><label for="sBaslik">Sayfa başlığı</label><input id="sBaslik" required></div>
+      <div class="tam"><label for="sMetin">Metin</label><textarea id="sMetin" style="min-height:180px" required></textarea></div>
+      <div class="tam"><label for="sGorsel">Sayfa görseli</label><input id="sGorsel" type="file" accept="image/*"></div>
+    </div>
+    <p><button class="btn" type="submit">Değişiklikleri kaydet</button></p>
+    <div class="bildirim" id="sBildirim" role="status"></div>
+  </form>
+</section>
+
+</main>
+<script src="js/adminKoruma.js"></script>
+<script>
+  /*Çıkış*/
+  document.getElementById('cikisBtn').addEventListener('click', function () {
+    sessionStorage.removeItem('asiyanAdmin');
+    location.href = 'index.html';
+  });
+/* Sekme geçişi */
+document.querySelectorAll('aside [role=tab]').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('aside [role=tab]').forEach(function(x){x.setAttribute('aria-selected','false')});
+    b.setAttribute('aria-selected','true');
+    document.querySelectorAll('main section').forEach(function(s){s.hidden = s.id !== b.dataset.hedef});
+  });
+});
+
+function bildir(id,m){var e=document.getElementById(id);e.textContent=m;e.classList.add('acik');setTimeout(function(){e.classList.remove('acik')},3500)}
+function kacis(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+
+/* Silme (tüm tablolar) */
+document.addEventListener('click',function(e){
+  if(e.target.classList.contains('btn-sil')){e.target.closest('tr').remove()}
+});
+
+/* Duyuru ekleme: yeniden eskiye sıralı */
+document.getElementById('duyuruForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var ekler='';
+  [['dResim','Resim'],['dPdf','PDF'],['dWord','Word']].forEach(function(x){
+    if(document.getElementById(x[0]).files.length){ekler+='<span class="etiket">'+x[1]+'</span>'}
+  });
+  var t=document.getElementById('dTarih').value, p=t.split('-');
+  var tr=document.createElement('tr'); tr.dataset.tarih=t;
+  tr.innerHTML='<td>'+p[2]+'.'+p[1]+'.'+p[0]+'</td><td>'+kacis(document.getElementById('dBaslik').value)+'</td><td>'+(ekler||'-')+'</td><td><button class="btn-sil" type="button">Sil</button></td>';
+  var tb=document.getElementById('dTablo'); tb.appendChild(tr);
+  Array.from(tb.rows).sort(function(a,b){return b.dataset.tarih.localeCompare(a.dataset.tarih)}).forEach(function(r){tb.appendChild(r)});
+  this.reset(); bildir('dBildirim','Duyuru kaydedildi.');
+});
+
+/* Ürün ekleme */
+document.getElementById('urunForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=parseFloat(document.getElementById('uFiyat').value).toLocaleString('tr-TR');
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td>'+kacis(document.getElementById('uAd').value)+'</td><td>'+document.getElementById('uKategori').value+'</td><td>'+document.getElementById('uDonem').value+'</td><td>₺'+f+'</td><td>'+(document.getElementById('uSlider').checked?'Evet':'Hayır')+'</td><td><button class="btn-sil" type="button">Sil</button></td>';
+  document.getElementById('uTablo').appendChild(tr);
+  this.reset(); bildir('uBildirim','Ürün kaydedildi.');
+});
+
+/* Sayfa metni */
+document.getElementById('sayfaForm').addEventListener('submit',function(e){
+  e.preventDefault(); bildir('sBildirim','"'+document.getElementById('sSecim').value+'" sayfası güncellendi.');
+});
+</script>
+</body>
+</html>

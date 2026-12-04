@@ -1,0 +1,746 @@
+/* =====================================================
+   AŞİYAN - style.css
+   Renk paleti:
+   Krem #EFE8DD | Petrol #0B5A5D | Turkuaz #1D8A8E
+   Hardal #D49B2A | Zeytin #5E6B47 | Koyu #1C1F22
+   ===================================================== */
+
+
+/* =====================================================
+   BÖLÜM 1: ŞABLONDAN GELEN TEMEL STİLLER
+   ===================================================== */
+
+/*** Yükleme animasyonu (spinner) ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+
+/*** Yukarı çık butonu (sağ alt köşe) ***/
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 45px;
+    bottom: 45px;
+    z-index: 99;
+}
+
+/*** Butonlar ***/
+.btn {
+    transition: .5s;
+}
+
+/* Kare ve ikonlu butonlar (sosyal medya, yukarı çık) */
+.btn-square { width: 38px; height: 38px; }
+.btn-sm-square { width: 32px; height: 32px; }
+.btn-lg-square { width: 48px; height: 48px; }
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+}
+
+
+/*** Menü çubuğu (navbar) ***/
+.sticky-top {
+    top: -150px;
+    transition: .5s;
+}
+
+.navbar {
+    box-sizing: border-box;
+    padding: 15px 0;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 18px;
+    background-color: #EFE8DD;
+}
+
+.navbar .navbar-nav .nav-link {
+    margin-left: 30px;
+    padding: 0;
+    outline: none;
+    color: var(--bs-dark);
+}
+/* Giriş Yap / Üye Ol butonları */
+.navbar .navbar-auth {
+    margin-left: 30px;
+}
+
+.navbar .navbar-auth .btn {
+    padding: .45rem 1.1rem;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+/* Mobil: butonlar menünün altında, tam genişlik */
+@media (max-width: 991.98px) {
+    .navbar .navbar-auth {
+        margin: 1rem 0 .5rem;
+    }
+    .navbar .navbar-auth .btn {
+        flex: 1;
+    }
+}
+
+/* Klavye ile gezinirken alt menü de açılsın (erişilebilirlik) */
+@media (min-width: 992px) {
+    .navbar .nav-item:focus-within .dropdown-menu {
+        top: 100%;
+        visibility: visible;
+        opacity: 1;
+    }
+}
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+    color: var(--bs-primary);
+}
+
+/* Açılır menü oku (Font Awesome ikonu) */
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.navbar .dropdown-menu .dropdown-item:hover,
+.navbar .dropdown-menu .dropdown-item.active {
+    color: var(--bs-white);
+    background: var(--bs-primary);
+}
+
+/* Mobil: menü linkleri alt alta */
+@media (max-width: 991.98px) {
+    .navbar .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+/* Masaüstü: alt menü üzerine gelince yumuşak açılır */
+@media (min-width: 992px) {
+    .navbar .nav-item .dropdown-menu {
+        display: block;
+        border: none;
+        margin-top: 0;
+        top: 150%;
+        opacity: 0;
+        visibility: hidden;
+        transition: .5s;
+    }
+
+    .navbar .nav-item:hover .dropdown-menu {
+        top: 100%;
+        visibility: visible;
+        transition: .5s;
+        opacity: 1;
+    }
+}
+
+
+/*** Hero (ana sayfa üst alan + slider çerçevesi) ***/
+.hero-header {
+    margin-top: -100px;
+    padding-top: 150px;
+    background: url(../img/herobg.png) top center;
+    background-size: cover;
+}
+
+.hero-header .breadcrumb-item + .breadcrumb-item::before {
+    color: var(--light);
+}
+
+/* Slider'ın arkasındaki petrol renkli şerit */
+.header-carousel {
+    position: relative;
+    padding: 45px 90px 45px 0;
+}
+
+.header-carousel::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    right: 0;
+    width: calc(50% + 45px);
+    height: 100%;
+    background: var(--bs-primary);
+    z-index: -1;
+}
+
+/* Slider noktaları (sağda dikey) */
+.header-carousel .owl-dots {
+    position: absolute;
+    top: 50%;
+    right: 38px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 5px 0;
+    width: 15px;
+    height: 15px;
+    border: 2px solid var(--bs-white);
+    transition: .5s;
+}
+
+.header-carousel .owl-dot.active {
+    height: 30px;
+    background: var(--bs-white);
+}
+
+
+/*** Hakkımızda (about.html için saklandı) ***/
+.about-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-img::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: url(../img/bg-about-img.png) top left no-repeat;
+    background-size: contain;
+}
+
+
+/*** Hizmet / Ürün kartları (service.html için saklandı) ***/
+.service-item {
+    position: relative;
+    padding: 30px 25px;
+    transition: .5s;
+}
+
+.service-item.bg-primary:hover { background: var(--bs-light) !important; }
+.service-item.bg-primary p { color: var(--bs-light); transition: .5s; }
+.service-item.bg-primary:hover p { color: var(--bs-secondary); }
+
+.service-item.bg-light:hover { background: var(--bs-primary) !important; }
+.service-item.bg-light p { color: var(--bs-secondary); transition: .5s; }
+.service-item.bg-light:hover p { color: var(--bs-light); }
+
+.service-item .service-img h3 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 0 12px 7px 0;
+}
+
+.service-item.bg-primary .service-img h3 {
+    background: var(--bs-primary);
+    color: var(--bs-white);
+    transition: .5s;
+}
+
+.service-item.bg-primary:hover .service-img h3 {
+    background: var(--bs-light);
+    color: var(--bs-dark);
+}
+
+.service-item.bg-light .service-img h3 {
+    background: var(--bs-light);
+    color: var(--bs-dark);
+    transition: .5s;
+}
+
+.service-item.bg-light:hover .service-img h3 {
+    background: var(--bs-primary);
+    color: var(--bs-white);
+}
+
+
+/*** İletişim formu bölümü (newsletter sınıfı) ***/
+.newsletter {
+    background: url(../img/hero-bg.jpg) bottom right no-repeat;
+    background-size: cover;
+}
+
+@media (min-width: 992px) {
+    .newsletter .container { max-width: 100% !important; }
+    .newsletter .newsletter-text { padding-right: calc(((100% - 960px) / 2) + .75rem); }
+}
+
+@media (min-width: 1200px) {
+    .newsletter .newsletter-text { padding-right: calc(((100% - 1140px) / 2) + .75rem); }
+}
+
+@media (min-width: 1400px) {
+    .newsletter .newsletter-text { padding-right: calc(((100% - 1320px) / 2) + .75rem); }
+}
+
+
+/*** Footer ***/
+.footer .btn.btn-link {
+    display: block;
+    margin-bottom: 10px;
+    padding: 0;
+    text-align: left;
+    color: rgba(255,255,255,.5);
+    font-weight: normal;
+    transition: .3s;
+}
+
+.footer .btn.btn-link:hover {
+    color: var(--bs-white);
+    letter-spacing: 1px;
+    box-shadow: none;
+}
+
+/* Hızlı bağlantıların başındaki ok ikonu */
+.footer .btn.btn-link::before {
+    position: relative;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.footer .copyright {
+    padding: 25px 0;
+    font-size: 14px;
+    border-top: 1px solid rgba(256, 256, 256, .1);
+}
+
+.footer .copyright a { color: rgba(255,255,255,.5); }
+.footer .copyright a:hover { color: var(--bs-white); }
+
+.footer .footer-menu a {
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right: 1px solid rgba(255, 255, 255, .1);
+}
+
+.footer .footer-menu a:last-child {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+}
+
+
+/* =====================================================
+   BÖLÜM 2: AŞİYAN'A ÖZEL STİLLER
+   ===================================================== */
+
+/*** Slider (hero içindeki tıklanabilir ürün görselleri) ***/
+.asiyan-slide {
+    position: relative;
+    display: block;
+    color: #fff;
+    text-decoration: none;
+}
+
+.asiyan-slide img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Görselin altındaki koyu gradyanlı yazı alanı */
+.asiyan-slide-yazi {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 2.5rem 1.25rem 1rem;
+    background: linear-gradient(to top, rgba(0,0,0,.75), rgba(0,0,0,0));
+}
+
+.asiyan-slide-yazi h3 { margin: 0 0 .25rem; font-size: 1.35rem; color: #fff; }
+.asiyan-slide-yazi p { margin: 0; font-size: .95rem; color: #fff; }
+
+.asiyan-slide-fiyat {
+    display: inline-block;
+    margin-top: .4rem;
+    padding: .15rem .6rem;
+    background: #fff;
+    color: #1C1F22;
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+.asiyan-slide:hover .asiyan-slide-yazi h3 { text-decoration: underline; }
+/* Klavye ile gezinirken görünen hardal çerçeve (erişilebilirlik) */
+.asiyan-slide:focus-visible { outline: 3px solid #D49B2A; outline-offset: -3px; }
+
+
+/*** Duyurular: kart (iki sayfada ortak) ***/
+.asiyan-duyuru-kart {
+    background-color: #0B5A5D;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    padding: 1.5rem;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+.asiyan-tarih {
+    display: block;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.82);
+    margin-bottom: 0.55rem;
+}
+
+.asiyan-duyuru-kart h3 {
+    font-size: 1.15rem;
+    line-height: 1.35;
+    margin-bottom: 0.6rem;
+    color: #FFFFFF;
+}
+
+.asiyan-duyuru-kart p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* "Detayları gör" ve "Daha Fazla" butonları */
+.asiyan-detay-btn,
+.asiyan-daha-fazla-btn {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #0B5A5D;
+    border: 1px solid #0B5A5D;
+    border-radius: 5px;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.asiyan-detay-btn { align-self: flex-start; border-color: #FFFFFF; }
+.asiyan-detay-btn:hover { background-color: transparent; color: #FFFFFF; }
+
+.asiyan-daha-fazla-btn { background-color: #0B5A5D; color: #FFFFFF; }
+.asiyan-daha-fazla-btn:hover { background-color: transparent; color: #0B5A5D; }
+
+.asiyan-detay-btn:focus-visible,
+.asiyan-daha-fazla-btn:focus-visible { outline: 3px solid #D49B2A; outline-offset: 2px; }
+
+
+/*** Duyurular: ANA SAYFA (yatay kayan) ***/
+.asiyan-kayan-duyurular {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.85rem;
+}
+
+.asiyan-kayan-duyurular::-webkit-scrollbar { height: 8px; }
+
+.asiyan-kayan-duyurular::-webkit-scrollbar-thumb {
+    background: rgba(11, 90, 93, 0.45);
+    border-radius: 999px;
+}
+
+.asiyan-kayan-duyurular .asiyan-duyuru-kart {
+    flex: 0 0 300px;
+    scroll-snap-align: start;
+}
+
+@media (min-width: 992px) {
+    .asiyan-kayan-duyurular .asiyan-duyuru-kart { flex: 0 0 calc(33.333% - 0.84rem); }
+}
+
+
+/*** Duyurular: duyurular.html (kaydırmasız ızgara) ***/
+.asiyan-duyuru-izgara {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+@media (max-width: 991.98px) {
+    .asiyan-duyuru-izgara { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 575.98px) {
+    .asiyan-duyuru-izgara { grid-template-columns: 1fr; }
+}
+
+/*** Dönemsel ev dizaynı (sade yazı düzeni) ***/
+.asiyan-donem-listesi {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+/* Her dönem: çerçevesiz, düz bir bölüm */
+.asiyan-donem-blok {
+    background: none;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+}
+
+/* Dönem başlığı: düz yazı, altında ince çizgi */
+.asiyan-blok-baslik {
+    padding: 0 0 .6rem;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #0B5A5D;
+    background: none;
+    border-bottom: 1px solid rgba(11, 90, 93, 0.3);
+}
+
+.asiyan-blok-icerik {
+    padding: 0;
+    background: none;
+    color: #1E2B2C;
+}
+
+.asiyan-donem-ozet p {
+    margin-bottom: 0.6rem;
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+/* Renk yuvarlakları kapalı; renkler "Renk paleti:" yazısında duruyor */
+.asiyan-renk-paleti { display: none; }
+
+/* Oda kartları: sade krem kart */
+.asiyan-oda-kartlar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+    margin-top: 1.25rem;
+}
+
+.asiyan-oda-kart {
+    background-color: #F6F1E6;
+    color: #1E2B2C;
+    border: 1px solid rgba(11, 90, 93, 0.25);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.asiyan-oda-kart img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+}
+
+.asiyan-oda-govde { padding: 1.1rem 1.15rem 0.75rem; }
+
+.asiyan-oda-kart h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.45rem;
+    color: #0B5A5D;
+}
+
+.asiyan-oda-kart p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #1E2B2C;
+}
+
+/* Buton: tek vurgu rengi petrol */
+.asiyan-oda-btn {
+    display: inline-block;
+    align-self: flex-start;
+    margin: 0 1.15rem 1.15rem;
+    background-color: #0B5A5D;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 0.45rem 0.9rem;
+    border-radius: 5px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    border: 1px solid #0B5A5D;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.asiyan-oda-btn:hover {
+    background-color: transparent;
+    color: #0B5A5D;
+}
+
+.asiyan-oda-btn:focus-visible { outline: 3px solid #D49B2A; outline-offset: 2px; }
+
+/* Tablet: 2 sütun, mobil: 1 sütun */
+@media (max-width: 991.98px) {
+    .asiyan-oda-kartlar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 575.98px) {
+    .asiyan-oda-kartlar { grid-template-columns: 1fr; }
+}
+
+/* Tablet: 2 sütun, mobil: 1 sütun */
+@media (max-width: 991.98px) {
+    .asiyan-oda-kartlar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 575.98px) {
+    .asiyan-oda-kartlar { grid-template-columns: 1fr; }
+}
+
+
+/*** Rakamlarla Aşiyan (sayı kutuları + grafikler) ***/
+.asiyan-sayi-kutu {
+    background-color: #F6F1E6;
+    border: 1px solid rgba(11, 90, 93, 0.24);
+    border-top: 4px solid #0B5A5D;
+    border-radius: 8px;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.asiyan-sayi-deger {
+    font-size: 2.15rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #0B5A5D;
+    margin-bottom: 0.35rem;
+}
+
+.asiyan-sayi-etiket {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #162627;
+    margin-bottom: 0.25rem;
+}
+
+.asiyan-sayi-kutu small {
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: rgba(22, 38, 39, 0.78);
+}
+
+/* Grafik kutusu ve başlığı */
+.asiyan-grafik-kutu {
+    background-color: #F6F1E6;
+    border: 1px solid rgba(11, 90, 93, 0.24);
+    border-radius: 8px;
+    padding: 1.5rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.asiyan-grafik-baslik {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #162627;
+    text-align: center;
+    margin-bottom: 1.35rem;
+}
+
+/* Chart.js grafiklerinin yüksekliği (şart: canvas'ın kabı sabit yükseklikte olmalı) */
+.asiyan-canvas-kap {
+    position: relative;
+    height: 300px;
+}
+
+
+/*** Footer'daki Google Harita ***/
+.asiyan-footer-harita {
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.asiyan-footer-harita iframe {
+    width: 100%;
+    height: 280px;
+    border: 0;
+    display: block;
+}
+/* Tablet ve mobil: slider kenar boşluğunu küçült */
+@media (max-width: 991.98px) {
+    .header-carousel { padding: 30px 30px 30px 0; }
+    .header-carousel .owl-dots { right: 8px; }
+    .asiyan-slide img { height: 240px; }
+}
+
+@media (max-width: 575.98px) {
+    .asiyan-slide-yazi h3 { font-size: 1.1rem; }
+    .asiyan-slide-yazi p { font-size: .85rem; }
+}
+
+/*** Ekip kartları (tasarim / uretim birimleri) ***/
+.team-item img { transition: .5s; }
+.team-item:hover img { transform: scale(1.2); }
+
+.team-overlay {
+    position: absolute;
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    background: linear-gradient(rgba(255, 255, 255, .1) 50%, var(--bs-dark));
+    z-index: 1;
+}
+
+.team-overlay small {
+    display: inline-block;
+    padding: 3px 15px;
+    color: var(--bs-white);
+    background: var(--bs-primary);
+}
+
+.asiyan-urun-sayfa { padding: 3rem 0; }
+/* Yan menü */
+.asiyan-donem-menu { background:#fff; border-radius:12px; padding:.5rem; box-shadow:0 2px 10px rgba(0,0,0,.06); }
+.asiyan-donem-menu h2 { font-size:1rem; margin:.6rem .75rem .4rem; text-transform:uppercase; letter-spacing:.05em; }
+.asiyan-donem-menu a { display:block; padding:.7rem .9rem; border-radius:8px; color:#333; text-decoration:none; font-weight:600; }
+.asiyan-donem-menu a:hover { background:#f3ede3; }
+.asiyan-donem-menu a.aktif { background:#212529; color:#fff; }
+.asiyan-donem-menu a { line-height:1.3; }
+@media (min-width: 576px) { .asiyan-donem-menu { position:sticky; top:100px; } }
+@media (max-width: 575.98px) { .asiyan-donem-menu a { padding:.6rem .8rem; } }
+/* Ürün kartları: duyuru kartı yapısı, ızgara içinde */
+.asiyan-urun-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:1.25rem; }
+.asiyan-urun-grid .asiyan-duyuru-kart { flex:none; width:auto; min-width:0; max-width:none; height:100%; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; }
+.asiyan-urun-gorsel { position:relative; aspect-ratio:4/3; margin:-1px -1px 1rem; background:linear-gradient(135deg,#e6dccb,#cdbfa8); display:flex; align-items:center; justify-content:center; color:#fff; font-size:2.5rem; }
+.asiyan-urun-gorsel img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+/* Kaydırma: menüden tıklayınca yumuşak geçiş, sabit navbar altında kalmasın */
+html { scroll-behavior:smooth; }
+.asiyan-donem-bolum { scroll-margin-top:110px; margin-bottom:3rem; }
+.asiyan-donem-bolum:last-child { margin-bottom:0; }
