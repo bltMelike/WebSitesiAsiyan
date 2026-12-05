@@ -169,6 +169,9 @@
  /*İLETİİSİM */
  (function () {
   var form = document.getElementById('geriBildirimForm');
+  
+  if (!form) return;   // bu sayfada form yoksa hiçbir şey yapma
+
   var durum = document.getElementById('formDurum');
   var btn = form.querySelector('button[type="submit"]');
 

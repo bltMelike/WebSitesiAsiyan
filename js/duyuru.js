@@ -42,6 +42,22 @@
         "Bu tasarım anlayışı, sonraki on yıllarda mutfakların nasıl planlandığını değiştirdi. Bugün tezgah, ocak ve dolapların birlikte tasarlanmasını normal karşılamamızın nedeni, bir asırlık bu fikirdir."
       ],
       ekler: []
+    },
+    6: {
+      baslik: "Biliyor muydunuz? Eames koltuğu, eski İngiliz club koltuğuna modern bir cevaptı",
+      paragraflar: [
+        "Charles ve Ray Eames çifti, 1956'da Herman Miller için tasarladıkları Lounge Chair ve Ottoman setini tanıttı. Tasarım, eski İngiliz club koltuklarının derin ve rahat havasını, o zamanın yeni teknolojisi olan kıvrılmış kontrplak kabuklarla yeniden yorumluyordu.",
+        "İlk üretimlerde koyu renkli gülağacı kaplama ve deri minderler kullanıldı. Aradan yaklaşık yetmiş yıl geçmesine rağmen hâlâ üretilen bu koltuk, 1950'ler ve 60'lar modern salonlarının simgesi sayılıyor."
+      ],
+      ekler: []
+    },
+    7: {
+      baslik: "Biliyor muydunuz? 80'lerin renkli mobilyaları Milano'da bir grup tasarımcıdan çıktı",
+      paragraflar: [
+        "İtalyan tasarımcı Ettore Sottsass'ın başını çektiği bir grup tasarımcı, 1980'in sonunda Milano'da Memphis Grubu'nu kurdu ve ilk koleksiyonlarını 1981'de sergiledi. Grubun adının, toplantı sırasında çalan bir Bob Dylan şarkısından geldiği anlatılır.",
+        "Memphis tasarımları o güne kadar “iyi zevk” sayılan sade çizgilere karşı çıkıyordu: laminat yüzeyler, parlak renkler, geometrik desenler ve beklenmedik formlar. 80'lerin cesur renk kontrastları ve geometrik halıları bu akımdan beslenmiştir."
+      ],
+      ekler: []
     }
   };
 
